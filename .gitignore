@@ -1,0 +1,47 @@
+# MoMo Configuration (chứa API keys nhạy cảm)
+momo_config.php
+
+# Database Configuration
+config.php
+
+# Google OAuth Configuration
+google_config.php
+
+# VNPay Configuration
+vnpay_config.php
+
+# Logs
+*.log
+error_log
+debug.log
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Uploaded files (nếu có folder uploads)
+uploads/*
+!uploads/.gitkeep
+
+# Cache
+cache/
+*.cache
+
+# Environment files
+.env
+.env.local
+.env.production
